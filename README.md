@@ -58,7 +58,6 @@ Requires JDK 17 and a reachable MongoDB instance.
 - CI secrets: `SONAR_TOKEN`, `SONAR_HOST_URL`
 
 ## Known limitations
-- `application.yml` currently contains a hardcoded MongoDB Atlas connection string with credentials. Those credentials should be rotated and the file changed to read from an environment variable.
 - Passwords are stored and compared in plain text; there is no authentication, session or token handling.
 - No input validation; CORS is open to all origins (`@CrossOrigin`).
 - The CI workflow only runs a SonarQube scan; it does not build or run tests.
